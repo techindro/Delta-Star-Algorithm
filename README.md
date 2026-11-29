@@ -27,7 +27,7 @@ Where you could use it:
 
 ## Why a plain shortest path fails
 
-A plain shortest path only looks at walls, so it walks straight into patrolling guards. I tried it on random 30 × 30 maps, and here's what I saw. It hit a guard in 16 % of the maps with 2 guards, and in 76 % of the maps with 20 guards. Dancing Star never hit one. It solved about 1 380 of the 1 399 maps and had 0 collisions in all of them. In the rest, no safe path existed within the time limit.
+A plain shortest path only looks at walls, so it walks straight into patrolling guards. I tried it on random 30 × 30 maps, and here's what I saw. It hit a guard in 16 % of the maps with 2 guards, and in 76 % of the maps with 20 guards. Delta Star never hit one. It solved about 1 380 of the 1 399 maps and had 0 collisions in all of them. In the rest, no safe path existed within the time limit.
 
 ## How it works
 
